@@ -14,6 +14,7 @@ from dipy.io.streamline import save_tck
 from matplotlib import pyplot as plt
 import seaborn as sns
 from utils import save_figure
+from tcks_input import resolve_tcks_dir
 from typing import Optional, List
 from analyze_group_gyral_bias import (
     get_meridian_map,
@@ -676,7 +677,7 @@ def main():
         parc = Path(args.parc).resolve()
         label_json = Path(args.label_json).resolve()
     
-        tcks_dir = Path(args.tcks_dir).resolve()
+        tcks_dir = resolve_tcks_dir(args.tcks_dir)
     
     elif args.input_mode == "whole_tractogram":
         required = {

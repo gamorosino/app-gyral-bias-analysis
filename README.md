@@ -116,6 +116,7 @@ If curvature files are not provided, they are generated from FreeSurfer using `m
   ```
   track<ID>.tck
   ```
+* The tractograms may be in the `neuro/tcks` folder `tcks/` or, in older datasets, loose next to it; both are found
 * Parcel IDs match tractogram filenames
 * FreeSurfer directory contains:
 
